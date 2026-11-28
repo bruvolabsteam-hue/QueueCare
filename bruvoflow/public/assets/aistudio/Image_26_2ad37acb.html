@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-surface": "#0b1c30", "on-primary-container": "#003427", "on-secondary-fixed": "#0e1c2f", "surface-container-low": "#eff4ff", "error": "#ba1a1a", "primary": "#006b53", "on-secondary": "#ffffff", "surface-dim": "#cbdbf5", "on-primary-fixed-variant": "#00513e", "background": "#f8f9ff", "surface-bright": "#f8f9ff", "on-primary-fixed": "#002117", "secondary-container": "#d6e3fe", "outline": "#6c7a74", "on-secondary-container": "#58657b", "secondary": "#525f75", "surface-variant": "#d3e4fe", "inverse-primary": "#59dcb5", "on-surface-variant": "#3d4a44", "secondary-fixed-dim": "#bac7e1", "on-tertiary": "#ffffff", "surface-container-lowest": "#ffffff", "on-primary": "#ffffff", "secondary-fixed": "#d6e3fe", "tertiary-fixed": "#ffddb8", "surface-container": "#e5eeff", "error-container": "#ffdad6", "tertiary": "#855300", "on-tertiary-container": "#422700", "primary-container": "#00a884", "primary-fixed-dim": "#59dcb5", "surface-container-high": "#dce9ff", "on-tertiary-fixed-variant": "#653e00", "primary-fixed": "#79f9d0", "surface-tint": "#006b53", "tertiary-fixed-dim": "#ffb95f", "on-tertiary-fixed": "#2a1700", "on-error-container": "#93000a", "surface-container-highest": "#d3e4fe", "inverse-on-surface": "#eaf1ff", "inverse-surface": "#213145", "tertiary-container": "#cf8400", "outline-variant": "#bccac2", "on-background": "#0b1c30", "surface": "#f8f9ff", "on-secondary-fixed-variant": "#3a475c", "on-error": "#ffffff" }, borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, spacing: { "gutter-lg": "1.5rem", "margin-sm": "0.75rem", "space-md": "0.75rem", "space-xs": "0.25rem", "space-xl": "1.5rem", "space-sm": "0.5rem", "gutter": "1rem", "gutter-sm": "0.75rem", "margin": "1rem", "space-lg": "1rem", "margin-lg": "1.5rem", "space-2xl": "2rem" }, fontFamily: { "body-md": ["Inter"], "body-sm": ["Inter"], "label-md": ["Inter"], "caption": ["Inter"], "headline-lg": ["Plus Jakarta Sans"], "label-lg": ["Inter"], "headline-md": ["Plus Jakarta Sans"], "label-sm": ["Inter"], "headline-sm": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "body-lg": ["Inter"] }, fontSize: { "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "caption": ["10px", { "lineHeight": "12px", "letterSpacing": "0.04em", "fontWeight": "500" }], "headline-lg": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600" }], "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }], "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }] } } } }</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#f8f9ff;}body{overscroll-behavior:none;min-height:100vh;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.03)] pt-safe"><div class="h-16 px-gutter flex items-center justify-between"><div class="flex items-center gap-space-sm min-w-0"><button aria-label="Go back" class="min-w-[44px] min-h-[44px] -ml-space-xs flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container-low transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[20px]">arrow_back</span></button><img alt="Brand logo. - Primary color: #00a884
+- Font: plusJakartaSans
+- Mode: light
+- Roundness: rounded-full
+" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida/AEtjO1UEu9pG-wMBiyVQPY8FW7_jPHWYPWJXX8TGCfO_6wexIrcdt7MxjNVYo1iWdOPk-qxUu60zdSuhA8QBmuYHTX3o848oIhzYjKwXV7UyFcCmkpUeEKQ9GnNn6kdxUrY8g5Df8-7TX3REraPGdvY4jQGSy3cpSxAGVDq7beQuisZjnJsAnII9oUqkpMXu2LXU50PRbWL-xFKQMst2yDLRxZTh867XMwXjYsfYsVrhc4XadIIDT84LWhU0DLY"/><div class="flex flex-col min-w-0 ml-space-xs"><div class="flex items-center gap-space-xs"><span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span><span class="font-label-sm text-label-sm text-primary tracking-wide uppercase">ClinicAI Verified</span></div><h1 class="font-headline-sm text-headline-sm text-on-surface truncate leading-tight">Verification Celebration</h1></div></div><div class="flex items-center gap-space-xs flex-shrink-0"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary/20" src="https://lh3.googleusercontent.com/aida/AEtjO1Wm88_9dt122bwt5XHBGVuZ1neqb3nNTgyaMWpxv4bxVxkzv6EDgs9a4bekKSgH-9MG2Rrq23D7tLWmdh8esLaM78hUDXohmK9n-4uwck3twgTP1jNv_M9un4FltEPsK7zCn1Svk8a77jri58CLCWK-4BGXdUKw1yu6IKvU9tHGwWpTg2IlTzdfwgiHApXLd_eO-MxVZPgh6u8Qo6Z2L8AE2TGn91VtC7IE6a1Mmm7H7PV37DJFhBhXHuU"/></div></div></header><main class="flex flex-col relative w-full pt-16 bg-surface pb-safe min-h-screen"><div class="flex flex-col w-full px-margin pb-space-2xl space-y-space-lg">
+<!-- Operational Clinic Identity Banner -->
+<div class="w-full bg-surface-container-low rounded-xl p-space-md shadow-sm">
+<div class="flex flex-col gap-space-sm sm:flex-row sm:items-center sm:justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="relative flex h-3 w-3">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-3 w-3 bg-primary"></span>
+</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Operational Node</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">City Care Clinic • Mangaluru Branch</span>
+</div>
+</div>
+<div class="inline-flex items-center gap-space-xs px-space-md py-1 bg-surface-container rounded-full self-start sm:self-auto">
+<span class="material-symbols-outlined text-[16px] text-secondary">desktop_windows</span>
+<span class="font-label-sm text-label-sm text-on-secondary-container">Desk Terminal #1 • Receptionist Mode</span>
+</div>
+</div>
+</div>
+<!-- Central Confirmation & Delight Visual -->
+<div class="flex flex-col items-center text-center py-space-md">
+<!-- Celebratory Multi-layered Ring Badge -->
+<div class="relative flex items-center justify-center w-28 h-28 mb-space-md">
+<div class="absolute inset-0 rounded-full bg-primary-fixed/40 animate-ping opacity-60"></div>
+<div class="absolute inset-2 rounded-full bg-primary-fixed-dim/30"></div>
+<div class="relative flex items-center justify-center w-20 h-20 rounded-full bg-primary text-on-primary shadow-xl">
+<span class="material-symbols-outlined text-[44px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<!-- Subtle particle sparkles -->
+<span class="absolute top-1 right-2 text-primary animate-bounce">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">arrow_back_ios_new</span>
+</span>
+<span class="absolute bottom-2 left-2 text-primary-container">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mb-space-xs">
+      Reception Desk Online
+    </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs mb-space-md">
+      AI Receptionist is active and ready to handle incoming calls and assign tokens.
+    </p>
+<!-- Telemetry Chip -->
+<div class="inline-flex items-center gap-space-xs px-space-md py-1.5 rounded-full bg-surface-container-high text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">bolt</span>
+<span class="font-caption text-caption tracking-wider uppercase font-semibold text-primary">Voice Node v2.4</span>
+<span class="text-outline-variant font-caption text-caption">•</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">99.4% Uptime</span>
+<span class="text-outline-variant font-caption text-caption">•</span>
+<span class="font-label-sm text-label-sm text-primary">Zero Latency</span>
+</div>
+</div>
+<!-- Today's Shift Snapshot Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[20px] text-primary" style="font-variation-settings: 'FILL' 1;">event_available</span>
+<span class="font-label-md text-label-md text-on-surface uppercase tracking-wider">Today's Shift Snapshot</span>
+</div>
+<span class="px-space-md py-1 bg-surface-container-low text-primary rounded-full font-label-sm text-label-sm">
+        Today, 12 Aug
+      </span>
+</div>
+<!-- Metrics Breakdown Rows -->
+<div class="space-y-space-sm">
+<!-- Duty Doctor Row -->
+<div class="flex items-start gap-space-md p-space-md bg-surface-container-low rounded-lg transition-transform active:scale-[0.99]">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center flex-shrink-0 text-primary">
+<span class="material-symbols-outlined text-[22px]">stethoscope</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-space-xs">
+<h3 class="font-label-lg text-label-lg text-on-surface truncate">Duty Doctor: Dr. K. Sharma</h3>
+<span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface-variant font-caption text-caption uppercase">Gen. Med</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">
+            Shift: 10:00 AM - 2:00 PM • Cabin 3 Ready
+          </p>
+</div>
+</div>
+<!-- AI Receptionist Status Row -->
+<div class="flex items-start gap-space-md p-space-md bg-surface-container-low rounded-lg transition-transform active:scale-[0.99]">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center flex-shrink-0 text-primary">
+<span class="material-symbols-outlined text-[22px]">graphic_eq</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-space-xs">
+<h3 class="font-label-lg text-label-lg text-on-surface truncate">AI Receptionist Status</h3>
+<div class="flex items-center gap-1 px-space-xs py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span>Active</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">
+            Handling calls, SMS queries &amp; appointments
+          </p>
+</div>
+</div>
+<!-- Current OPD Queue Row -->
+<div class="flex items-start gap-space-md p-space-md bg-surface-container-low rounded-lg transition-transform active:scale-[0.99]">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center flex-shrink-0 text-primary">
+<span class="material-symbols-outlined text-[22px]">pin</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-space-xs">
+<h3 class="font-label-lg text-label-lg text-on-surface truncate">Current OPD Queue</h3>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Token #1 Ready</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">
+            12 pre-booked slots today • Estimated wait ~0m
+          </p>
+</div>
+</div>
+<!-- Lab Reports Synced Row -->
+<div class="flex items-start gap-space-md p-space-md bg-surface-container-low rounded-lg transition-transform active:scale-[0.99]">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center flex-shrink-0 text-primary">
+<span class="material-symbols-outlined text-[22px]">clinical_notes</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-space-xs">
+<h3 class="font-label-lg text-label-lg text-on-surface truncate">Lab Reports Synced</h3>
+<span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface-variant font-caption text-caption">8 Reports</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">
+            Summarized and directly linked to OPD tokens
+          </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Operational CTA Bottom Dock -->
+<div class="flex flex-col w-full space-y-space-sm pt-space-xs">
+<button class="w-full flex items-center justify-center gap-space-sm py-3.5 px-space-lg rounded-full bg-primary text-on-primary font-label-lg text-label-lg shadow-md active:bg-primary-container transition-all" onclick="alert('Opening Live Queue Dashboard...')" type="button">
+<span>Open Live Queue Dashboard</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+<button class="w-full flex items-center justify-center gap-space-sm py-3 px-space-lg rounded-full bg-surface-container-lowest text-on-surface font-label-lg text-label-lg shadow-sm hover:bg-surface-container-low active:bg-surface-container transition-all" onclick="alert('Accessing Audio Records &amp; Transcript Vault...')" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">headset_mic</span>
+<span>View AI Receptionist Logs &amp; Audio Recordings</span>
+</button>
+<div class="text-center pt-space-xs">
+<button class="font-label-md text-label-md text-secondary hover:text-primary transition-colors underline" onclick="alert('Reassigning cabin roster...')" type="button">
+        Switch Cabin / Add Standby Doctor
+      </button>
+</div>
+</div>
+<!-- Security & Verified Compliance Footer -->
+<div class="pt-space-md border-t border-transparent text-center space-y-space-xs">
+<div class="flex items-center justify-center gap-space-xs text-on-surface-variant font-caption text-caption">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+<span>Encrypted Reception Gateway • Session auto-locks after 8h of inactivity.</span>
+</div>
+<div class="flex items-center justify-center gap-space-sm pt-1">
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-secondary font-caption text-caption uppercase tracking-wider">
+        ABDM Partner Verified
+      </span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-secondary font-caption text-caption uppercase tracking-wider">
+        ISO 27001 Certified
+      </span>
+</div>
+</div>
+</div></main></body></html>

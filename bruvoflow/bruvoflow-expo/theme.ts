@@ -1,0 +1,28 @@
+export const BruvoTheme = {
+  colors: {
+    background: '#0b0f12',
+    card: '#151a21',
+    cardElevated: '#1c232c',
+    surfaceHigh: '#242e3a',
+    border: '#232d3b',
+    borderGlow: 'rgba(0, 229, 188, 0.25)',
+    primary: '#00e5bc',
+    primaryDark: '#00a884',
+    onPrimary: '#00382b',
+    primaryContainer: '#004d3c',
+    secondary: '#38bdf8',
+    secondaryContainer: '#0c384d',
+    amber: '#f59e0b',
+    amberContainer: '#452b00',
+    error: '#ef4444',
+    errorContainer: '#450a0a',
+    textWhite: '#ffffff',
+    textMuted: '#8e9bae',
+    textDim: '#5b687a',
+  },
+  borderRadius: {
+    card: 20,
+    tile: 16,
+    pill: 9999,
+  },
+};

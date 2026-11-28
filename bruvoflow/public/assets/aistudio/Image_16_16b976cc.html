@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;margin:0;padding:0;background-color:#f8f9ff;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-primary-fixed-variant": "#00513e", "on-secondary": "#ffffff", "primary-container": "#00a884", "on-tertiary-fixed": "#2a1700", "error": "#ba1a1a", "on-tertiary": "#ffffff", "error-container": "#ffdad6", "on-error-container": "#93000a", "outline-variant": "#bccac2", "on-tertiary-container": "#422700", "on-secondary-fixed": "#0e1c2f", "inverse-on-surface": "#eaf1ff", "on-surface": "#0b1c30", "primary": "#006b53", "on-primary-fixed": "#002117", "inverse-surface": "#213145", "secondary-fixed-dim": "#bac7e1", "on-secondary-container": "#58657b", "inverse-primary": "#59dcb5", "surface-container-low": "#eff4ff", "secondary-container": "#d6e3fe", "surface-container": "#e5eeff", "surface-dim": "#cbdbf5", "tertiary-fixed-dim": "#ffb95f", "surface-container-highest": "#d3e4fe", "surface-container-high": "#dce9ff", "surface-container-lowest": "#ffffff", "tertiary": "#855300", "on-primary-container": "#003427", "surface-tint": "#006b53", "outline": "#6c7a74", "on-surface-variant": "#3d4a44", "tertiary-container": "#cf8400", "primary-fixed-dim": "#59dcb5", "background": "#f8f9ff", "on-background": "#0b1c30", "secondary-fixed": "#d6e3fe", "secondary": "#525f75", "surface-variant": "#d3e4fe", "surface-bright": "#f8f9ff", "on-tertiary-fixed-variant": "#653e00", "on-primary": "#ffffff", "on-secondary-fixed-variant": "#3a475c", "tertiary-fixed": "#ffddb8", "primary-fixed": "#79f9d0", "on-error": "#ffffff", "surface": "#f8f9ff" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "space-lg": "1rem", "space-xl": "1.5rem", "space-2xl": "2rem", "gutter-sm": "0.75rem", "margin": "1rem", "space-sm": "0.5rem", "margin-sm": "0.75rem", "margin-lg": "1.5rem", "gutter-lg": "1.5rem", "space-xs": "0.25rem", "space-md": "0.75rem", "gutter": "1rem" }, "fontFamily": { "body-md": ["Inter"], "label-lg": ["Inter"], "headline-lg": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "caption": ["Inter"], "headline-md": ["Plus Jakarta Sans"], "body-sm": ["Inter"], "body-lg": ["Inter"], "label-md": ["Inter"], "label-sm": ["Inter"] }, "fontSize": { "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}], "label-lg": ["14px", {"lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600"}], "headline-lg": ["26px", {"lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "700"}], "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}], "headline-sm": ["18px", {"lineHeight": "24px", "fontWeight": "600"}], "caption": ["10px", {"lineHeight": "12px", "letterSpacing": "0.04em", "fontWeight": "500"}], "headline-md": ["22px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600"}], "body-sm": ["13px", {"lineHeight": "18px", "fontWeight": "400"}], "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}], "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}], "label-sm": ["11px", {"lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600"}] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-gutter flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-xs min-w-0 flex-1"><button aria-label="Go back" class="w-11 h-11 -ml-space-xs flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container-high transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><img alt="ClinicAI Logo" class="h-7 w-auto object-contain flex-shrink-0 hidden sm:block" src="https://lh3.googleusercontent.com/aida/AEtjO1X9IA1Gg7aSge_QAWaSqqIGdmX867rVJVa6SgIBThuIpDNRxwBYFMfWj85MyKrCfb8oZvf0vNbRXRLdQGjKneHjrwnLkESSpucj3-QQzwcJ5qHe6zI6GpDO_Q6MVvj0ucpCWwqztgIfplYe--UO4RvoHeRADstG9B55TEOs-A1BftLQH-2lOmjX1h2Hjr5boVY1F8Sj7Rdve1hFFXpTuV-Nzyf4UJHYKLyxjdYopKvXP_OwVO7b0PrDwDc"/><h1 class="text-headline-sm font-headline-sm text-on-surface truncate ml-space-xs">Verify Mobile Number</h1></div><div class="flex items-center flex-shrink-0"><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-[0_1px_3px_rgba(11,25,44,0.08)]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBohn_YMq3Jc4v-WOwGxNocxvoRCstMuQMWbWjEuc2ZXQ6zhujgCnl3gMITi2pqo2hF8KGKkIoAJBwfriuYW1HyhoZD2vFsvHjOgKlA1QSa_1ARO8HDJXOd3M0Xj5EacwMYdC0AaOJTv6ACc2zRjxTAHRVgv15MpHjCqjy5vS9b_Bnazi9wKGTOGq_lB9yS2h-uKXotYSAiA4Yk_BxOR8r8xa8s3peG80wXyHqn8Dwr9Thii6EqIaH9"/></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-safe bg-surface min-h-screen"><div class="flex flex-col w-full max-w-md mx-auto px-margin pb-6 select-none">
+<!-- Brand / Pulse Graphic Badge -->
+<div class="flex justify-center mt-2 mb-4">
+<div class="relative w-16 h-16 rounded-full bg-secondary-container/50 flex items-center justify-center shadow-sm">
+<!-- Animated rotating dashed accent ring -->
+<svg class="absolute inset-0 w-full h-full animate-spin [animation-duration:12s]" viewbox="0 0 64 64">
+<circle class="text-primary-container" cx="32" cy="32" fill="none" r="28" stroke="currentColor" stroke-dasharray="4 6" stroke-width="2.5"></circle>
+</svg>
+<!-- Center Clinical ECG Pulse + Cross Symbol -->
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary shadow-sm">
+<span class="material-symbols-outlined text-[24px]">verified_user</span>
+</div>
+<!-- Little live pulse dot -->
+<span class="absolute top-1 right-1 flex h-3 w-3">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-fixed-dim opacity-75"></span>
+<span class="relative inline-flex rounded-full h-3 w-3 bg-primary"></span>
+</span>
+</div>
+</div>
+<!-- Heading & Contact Target Section -->
+<div class="text-center mb-6">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-space-xs">
+      Verify your phone
+    </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs mx-auto leading-relaxed">
+      We have sent a 6-digit verification code to
+      <span class="font-bold text-on-surface">+91 98765 43210</span>
+<button class="text-primary font-semibold underline text-body-sm ml-1 inline-flex items-center hover:opacity-80 transition-opacity" type="button">
+        (Edit number)
+      </button>
+</p>
+</div>
+<!-- 6-Digit OTP Field Container -->
+<div class="flex justify-center items-center gap-2 mb-5">
+<!-- Digit 1 (Filled) -->
+<div class="w-12 h-14 rounded-DEFAULT bg-surface-container-lowest shadow-sm flex items-center justify-center text-headline-md font-headline-md text-on-surface transition-all">
+      4
+    </div>
+<!-- Digit 2 (Filled) -->
+<div class="w-12 h-14 rounded-DEFAULT bg-surface-container-lowest shadow-sm flex items-center justify-center text-headline-md font-headline-md text-on-surface transition-all">
+      8
+    </div>
+<!-- Digit 3 (Filled) -->
+<div class="w-12 h-14 rounded-DEFAULT bg-surface-container-lowest shadow-sm flex items-center justify-center text-headline-md font-headline-md text-on-surface transition-all">
+      2
+    </div>
+<!-- Digit 4 (Active Focus with soft glow & caret animation) -->
+<div class="w-12 h-14 rounded-DEFAULT bg-surface-container-lowest shadow-md flex items-center justify-center text-headline-md font-headline-md text-primary relative shadow-primary-container/20">
+<div class="absolute inset-0 rounded-DEFAULT bg-primary/10 pointer-events-none"></div>
+<span class="w-0.5 h-6 bg-primary-container animate-pulse rounded-full"></span>
+</div>
+<!-- Digit 5 (Empty) -->
+<div class="w-12 h-14 rounded-DEFAULT bg-surface-container-low shadow-inner flex items-center justify-center text-headline-md font-headline-md text-secondary transition-all">
+<span class="w-2 h-2 rounded-full bg-outline-variant/60"></span>
+</div>
+<!-- Digit 6 (Empty) -->
+<div class="w-12 h-14 rounded-DEFAULT bg-surface-container-low shadow-inner flex items-center justify-center text-headline-md font-headline-md text-secondary transition-all">
+<span class="w-2 h-2 rounded-full bg-outline-variant/60"></span>
+</div>
+</div>
+<!-- Resend Timer & WhatsApp Delivery Row -->
+<div class="flex flex-col sm:flex-row items-center justify-center gap-2.5 mb-6">
+<!-- Resend Countdown Pill -->
+<div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-high text-on-secondary-container text-body-sm font-medium">
+<span class="material-symbols-outlined text-[16px] text-secondary">schedule</span>
+<span>Resend SMS in <strong class="text-on-surface font-semibold" id="countdown-val">00:28s</strong></span>
+</div>
+<!-- Alternate WhatsApp Channel Option -->
+<button class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest shadow-sm hover:bg-surface-container transition-colors active:scale-95" type="button">
+<span class="material-symbols-outlined text-[17px] text-primary" style="font-variation-settings: 'FILL' 1;">chat</span>
+<span class="text-body-sm font-semibold text-primary">Get OTP on WhatsApp</span>
+</button>
+</div>
+<!-- Primary CTA: Verify & Continue -->
+<button class="w-full h-12 rounded-full bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg shadow-md hover:shadow-lg flex items-center justify-center gap-2 active:scale-[0.98] transition-all mb-4" type="button">
+<span>Verify &amp; Continue</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+<!-- Security & Trust Footnote Banner -->
+<div class="p-3 rounded-DEFAULT bg-surface-container-low flex items-start gap-2.5 mb-4 shadow-sm">
+<div class="w-7 h-7 rounded-full bg-surface-container-highest flex items-center justify-center flex-shrink-0 text-primary">
+<span class="material-symbols-outlined text-[16px]">lock</span>
+</div>
+<div class="flex-1 min-w-0">
+<p class="font-body-sm text-body-sm text-on-surface leading-tight font-medium">
+        Secured with end-to-end clinical encryption
+      </p>
+<div class="flex items-center justify-between mt-1">
+<span class="font-caption text-caption text-secondary">Never share your OTP with anyone.</span>
+<span class="inline-flex items-center gap-0.5 font-label-sm text-label-sm text-on-primary-fixed-variant bg-primary-fixed px-1.5 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-[12px]">verified</span>
+          ABDM Certified
+        </span>
+</div>
+</div>
+</div>
+<!-- Numeric Soft Keypad for Ergonomic Triage Input -->
+<div class="bg-surface-container-lowest rounded-xl p-3 shadow-sm mt-auto">
+<div class="grid grid-cols-3 gap-2">
+<!-- 1 -->
+<button class="h-11 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface font-headline-sm text-headline-sm flex flex-col items-center justify-center active:scale-95 transition-all" type="button">
+        1
+      </button>
+<!-- 2 -->
+<button class="h-11 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface font-headline-sm text-headline-sm flex flex-col items-center justify-center active:scale-95 transition-all" type="button">
+        2
+        <span class="text-[9px] text-secondary -mt-1 leading-none tracking-widest font-normal">ABC</span>
+</button>
+<!-- 3 -->
+<button class="h-11 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface font-headline-sm text-headline-sm flex flex-col items-center justify-center active:scale-95 transition-all" type="button">
+        3
+        <span class="text-[9px] text-secondary -mt-1 leading-none tracking-widest font-normal">DEF</span>
+</button>
+<!-- 4 -->
+<button class="h-11 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface font-headline-sm text-headline-sm flex flex-col items-center justify-center active:scale-95 transition-all" type="button">
+        4
+        <span class="text-[9px] text-secondary -mt-1 leading-none tracking-widest font-normal">GHI</span>
+</button>
+<!-- 5 -->
+<button class="h-11 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface font-headline-sm text-headline-sm flex flex-col items-center justify-center active:scale-95 transition-all" type="button">
+        5
+        <span class="text-[9px] text-secondary -mt-1 leading-none tracking-widest font-normal">JKL</span>
+</button>
+<!-- 6 -->
+<button class="h-11 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface font-headline-sm text-headline-sm flex flex-col items-center justify-center active:scale-95 transition-all" type="button">
+        6
+        <span class="text-[9px] text-secondary -mt-1 leading-none tracking-widest font-normal">MNO</span>
+</button>
+<!-- 7 -->
+<button class="h-11 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface font-headline-sm text-headline-sm flex flex-col items-center justify-center active:scale-95 transition-all" type="button">
+        7
+        <span class="text-[9px] text-secondary -mt-1 leading-none tracking-widest font-normal">PQRS</span>
+</button>
+<!-- 8 -->
+<button class="h-11 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface font-headline-sm text-headline-sm flex flex-col items-center justify-center active:scale-95 transition-all" type="button">
+        8
+        <span class="text-[9px] text-secondary -mt-1 leading-none tracking-widest font-normal">TUV</span>
+</button>
+<!-- 9 -->
+<button class="h-11 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface font-headline-sm text-headline-sm flex flex-col items-center justify-center active:scale-95 transition-all" type="button">
+        9
+        <span class="text-[9px] text-secondary -mt-1 leading-none tracking-widest font-normal">WXYZ</span>
+</button>
+<!-- Blank / Biometric Quick Fill -->
+<div class="h-11 rounded-full flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px] opacity-40">fingerprint</span>
+</div>
+<!-- 0 -->
+<button class="h-11 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface font-headline-sm text-headline-sm flex flex-col items-center justify-center active:scale-95 transition-all" type="button">
+        0
+        <span class="text-[9px] text-secondary -mt-1 leading-none font-normal">+</span>
+</button>
+<!-- Backspace -->
+<button aria-label="Backspace" class="h-11 rounded-full bg-surface-container-low hover:bg-error-container text-on-surface hover:text-on-error-container flex items-center justify-center active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[22px]">backspace</span>
+</button>
+</div>
+</div>
+</div>
+<script>
+  // Dynamic countdown micro-interaction
+  let timeLeft = 28;
+  const countEl = document.getElementById('countdown-val');
+  if (countEl) {
+    const timer = setInterval(() => {
+      timeLeft--;
+      if (timeLeft <= 0) {
+        clearInterval(timer);
+        countEl.textContent = '00:00s';
+      } else {
+        const str = timeLeft < 10 ? '0' + timeLeft : timeLeft;
+        countEl.textContent = '00:' + str + 's';
+      }
+    }, 1000);
+  }
+</script></main></body></html>

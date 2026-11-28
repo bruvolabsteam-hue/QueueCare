@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-surface-variant": "#3d4a44", "on-primary-container": "#003427", "error-container": "#ffdad6", "on-surface": "#0b1c30", "inverse-primary": "#59dcb5", "on-tertiary-fixed": "#2a1700", "surface-tint": "#006b53", "surface-container-high": "#dce9ff", "on-secondary-fixed": "#0e1c2f", "primary": "#006b53", "secondary-container": "#d6e3fe", "inverse-on-surface": "#eaf1ff", "primary-fixed-dim": "#59dcb5", "on-primary-fixed-variant": "#00513e", "secondary": "#525f75", "on-primary-fixed": "#002117", "tertiary": "#855300", "primary-container": "#00a884", "error": "#ba1a1a", "on-background": "#0b1c30", "on-tertiary-fixed-variant": "#653e00", "surface": "#f8f9ff", "surface-container-low": "#eff4ff", "on-tertiary-container": "#422700", "outline": "#6c7a74", "inverse-surface": "#213145", "on-secondary-container": "#58657b", "secondary-fixed": "#d6e3fe", "on-secondary-fixed-variant": "#3a475c", "primary-fixed": "#79f9d0", "surface-bright": "#f8f9ff", "on-error-container": "#93000a", "tertiary-container": "#cf8400", "surface-dim": "#cbdbf5", "surface-container": "#e5eeff", "secondary-fixed-dim": "#bac7e1", "on-secondary": "#ffffff", "outline-variant": "#bccac2", "on-error": "#ffffff", "tertiary-fixed-dim": "#ffb95f", "surface-container-lowest": "#ffffff", "surface-container-highest": "#d3e4fe", "surface-variant": "#d3e4fe", "background": "#f8f9ff", "on-tertiary": "#ffffff", "on-primary": "#ffffff", "tertiary-fixed": "#ffddb8" }, borderRadius: { DEFAULT: "1rem", lg: "2rem", xl: "3rem", full: "9999px" }, spacing: { "margin-lg": "1.5rem", "gutter-sm": "0.75rem", "gutter-lg": "1.5rem", "space-md": "0.75rem", "margin": "1rem", "space-2xl": "2rem", "space-xs": "0.25rem", "space-lg": "1rem", "space-xl": "1.5rem", "space-sm": "0.5rem", "margin-sm": "0.75rem", "gutter": "1rem" }, fontFamily: { "headline-sm": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-md": ["Inter"], "label-md": ["Inter"], "body-lg": ["Inter"], "caption": ["Inter"], "label-sm": ["Inter"], "label-lg": ["Inter"], "body-sm": ["Inter"], "display-lg": ["Plus Jakarta Sans"] }, fontSize: { "headline-sm": ["18px", { lineHeight: "24px", fontWeight: "600" }], "headline-md": ["22px", { lineHeight: "28px", letterSpacing: "-0.01em", fontWeight: "600" }], "headline-lg": ["26px", { lineHeight: "34px", letterSpacing: "-0.015em", fontWeight: "700" }], "body-md": ["14px", { lineHeight: "20px", fontWeight: "400" }], "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "600" }], "body-lg": ["16px", { lineHeight: "24px", fontWeight: "400" }], "caption": ["10px", { lineHeight: "12px", letterSpacing: "0.04em", fontWeight: "500" }], "label-sm": ["11px", { lineHeight: "14px", letterSpacing: "0.03em", fontWeight: "600" }], "label-lg": ["14px", { lineHeight: "18px", letterSpacing: "0.01em", fontWeight: "600" }], "body-sm": ["13px", { lineHeight: "18px", fontWeight: "400" }], "display-lg": ["32px", { lineHeight: "40px", letterSpacing: "-0.02em", fontWeight: "700" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="Brand logo. - Primary color: #00a884
+- Font: plusJakartaSans
+- Mode: light
+- Roundness: rounded-full
+" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1UEu9pG-wMBiyVQPY8FW7_jPHWYPWJXX8TGCfO_6wexIrcdt7MxjNVYo1iWdOPk-qxUu60zdSuhA8QBmuYHTX3o848oIhzYjKwXV7UyFcCmkpUeEKQ9GnNn6kdxUrY8g5Df8-7TX3REraPGdvY4jQGSy3cpSxAGVDq7beQuisZjnJsAnII9oUqkpMXu2LXU50PRbWL-xFKQMst2yDLRxZTh867XMwXjYsfYsVrhc4XadIIDT84LWhU0DLY"/><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-none">ClinicAI Ops</span><span class="flex items-center gap-1 px-space-xs py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-caption text-caption"><span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span>Downtown HQ</span></div><span class="font-label-sm text-label-sm text-on-surface-variant">Live Queue</span></div></div><div class="flex items-center gap-space-sm"><button aria-label="Notifications" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 w-full bg-surface pt-16 pb-24"><div class="flex flex-col w-full px-margin pb-6 gap-space-lg select-none">
+<!-- Operational Subheader & Clinic Switcher -->
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<div class="flex items-center justify-between gap-space-sm">
+<!-- Clinic Branch Switcher Pill -->
+<button class="flex items-center gap-space-xs bg-surface-container-lowest px-space-md py-1.5 rounded-full shadow-sm active:scale-95 transition-transform max-w-[70%]">
+<span class="material-symbols-outlined text-primary text-[18px]">local_hospital</span>
+<span class="font-label-md text-label-md text-on-surface truncate">Apollo Clinic - Mangaluru</span>
+<span class="material-symbols-outlined text-secondary text-[16px]">expand_more</span>
+</button>
+<!-- Sync / AI Queue Ping Badge -->
+<div class="flex items-center gap-space-xs">
+<button class="relative w-10 h-10 rounded-full bg-surface-container-lowest shadow-sm flex items-center justify-center text-on-surface-variant active:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+<span class="absolute top-1.5 right-1.5 w-4 h-4 rounded-full bg-tertiary-container text-on-tertiary-container font-caption text-caption flex items-center justify-center font-bold">3</span>
+</button>
+<button class="w-10 h-10 rounded-full bg-surface-container-lowest shadow-sm flex items-center justify-center text-on-surface-variant active:rotate-180 transition-transform duration-500">
+<span class="material-symbols-outlined text-[20px]">sync</span>
+</button>
+</div>
+</div>
+<!-- Live Status Banner Strip -->
+<div class="flex items-center justify-between bg-surface-container-low px-space-md py-space-xs rounded-full">
+<div class="flex items-center gap-space-xs">
+<span class="relative flex h-2.5 w-2.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-container opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-primary"></span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface">AI Voice Bot: Active &amp; Dispatching</span>
+</div>
+<span class="font-caption text-caption text-secondary">Token Slot #15 Open</span>
+</div>
+</div>
+<!-- Operational Metrics Row -->
+<div class="grid grid-cols-3 gap-space-xs">
+<!-- Stat 1: Today's Appts -->
+<div class="flex flex-col justify-between bg-surface-container-lowest p-space-sm rounded-lg shadow-sm">
+<span class="font-label-sm text-label-sm text-secondary truncate">Today's Appts</span>
+<div class="flex items-baseline gap-1 my-0.5">
+<span class="font-headline-lg text-headline-lg text-on-surface leading-none">42</span>
+</div>
+<span class="font-caption text-caption text-primary font-semibold bg-surface-container px-1.5 py-0.5 rounded-full inline-flex items-center self-start">+6 walk-ins</span>
+</div>
+<!-- Stat 2: Currently In-Clinic -->
+<div class="flex flex-col justify-between bg-surface-container-lowest p-space-sm rounded-lg shadow-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary truncate">In-Clinic</span>
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+</div>
+<div class="flex items-baseline gap-1 my-0.5">
+<span class="font-headline-lg text-headline-lg text-on-surface leading-none">7</span>
+</div>
+<span class="font-caption text-caption text-secondary truncate">3 in triage</span>
+</div>
+<!-- Stat 3: Avg Wait Time -->
+<div class="flex flex-col justify-between bg-surface-container-lowest p-space-sm rounded-lg shadow-sm">
+<span class="font-label-sm text-label-sm text-secondary truncate">Avg. Wait</span>
+<div class="flex items-baseline gap-0.5 my-0.5">
+<span class="font-headline-lg text-headline-lg text-on-surface leading-none">14</span>
+<span class="font-label-sm text-label-sm text-secondary">m</span>
+</div>
+<span class="font-caption text-caption text-primary font-semibold inline-flex items-center truncate">
+<span class="material-symbols-outlined text-[12px] mr-0.5">trending_down</span>-3m vs yest
+      </span>
+</div>
+</div>
+<!-- Segmented Queue Filter Navigation Tabs -->
+<div class="flex items-center gap-space-xs overflow-x-auto no-scrollbar py-0.5 -mx-margin px-margin">
+<button class="px-space-md py-2 rounded-full bg-on-surface text-surface font-label-md text-label-md whitespace-nowrap shadow-sm">
+      Active Queue (12)
+    </button>
+<button class="px-space-md py-2 rounded-full bg-surface-container-lowest text-secondary font-label-md text-label-md whitespace-nowrap shadow-sm hover:bg-surface-container">
+      Dr. Sharma (Cabin 3)
+    </button>
+<button class="px-space-md py-2 rounded-full bg-surface-container-lowest text-secondary font-label-md text-label-md whitespace-nowrap shadow-sm hover:bg-surface-container">
+      Dr. Alva (Cabin 1)
+    </button>
+<button class="px-space-md py-2 rounded-full bg-surface-container-lowest text-secondary font-label-md text-label-md whitespace-nowrap shadow-sm hover:bg-surface-container">
+      Delayed / Hold (2)
+    </button>
+</div>
+<!-- QUEUE SECTIONS -->
+<div class="flex flex-col gap-space-lg">
+<!-- 1. NOW SERVING SECTION -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between px-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<h2 class="font-label-lg text-label-lg uppercase tracking-wider text-primary">Now Serving</h2>
+</div>
+<span class="font-label-sm text-label-sm text-secondary">Doctor Cabin 3 • Dr. Sharma</span>
+</div>
+<!-- Highlighted Urgent Active Consultation Card -->
+<div class="relative bg-surface-container-lowest rounded-xl shadow-md p-space-md overflow-hidden flex flex-col gap-space-md">
+<!-- Visual Status Indicator Pillar -->
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-primary-container"></div>
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<!-- Large Token Display -->
+<div class="flex flex-col items-center justify-center bg-primary text-on-primary w-12 h-12 rounded-xl shadow-sm">
+<span class="font-caption text-caption text-primary-fixed leading-none">TOKEN</span>
+<span class="font-headline-md text-headline-md leading-none font-bold">11</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Vikram Hegde</span>
+<span class="bg-surface-container text-on-secondary-container px-1.5 py-0.5 rounded-full font-label-sm text-label-sm">45M</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary">+91 98••• ••210</span>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+            In Consultation
+          </span>
+</div>
+<!-- Appointment Timestamps Meta Pill Grid -->
+<div class="flex items-center gap-space-xs bg-surface-container-low px-space-sm py-2 rounded-DEFAULT text-on-surface font-label-sm text-label-sm">
+<span class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-[14px]">schedule</span> 10:15 AM
+          </span>
+<span class="text-outline-variant">•</span>
+<span class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-[14px]">login</span> In: 10:10 AM
+          </span>
+<span class="text-outline-variant">•</span>
+<span class="text-primary font-semibold">12m inside</span>
+</div>
+<!-- Chief Complaint Highlight Box -->
+<div class="flex items-start gap-space-xs bg-surface p-space-sm rounded-DEFAULT">
+<span class="material-symbols-outlined text-primary text-[18px] mt-0.5">stethoscope</span>
+<div class="flex flex-col">
+<span class="font-caption text-caption text-secondary uppercase font-semibold">Chief Complaint</span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Hypertension review &amp; Routine ECG check</span>
+</div>
+</div>
+<!-- Doctor Visit Action Bar -->
+<div class="flex items-center gap-space-xs pt-space-xs">
+<button class="flex-1 h-12 bg-primary text-on-primary rounded-full font-label-lg text-label-lg flex items-center justify-center gap-1.5 shadow-sm active:opacity-90">
+<span class="material-symbols-outlined text-[20px]">check_circle</span>
+<span>Complete Visit</span>
+</button>
+<button class="h-12 px-space-md bg-surface-container-low text-on-surface rounded-full font-label-md text-label-md flex items-center justify-center gap-1 active:bg-surface-container">
+<span class="material-symbols-outlined text-[18px] text-primary">description</span>
+<span>Reports (2)</span>
+</button>
+<button class="w-12 h-12 rounded-full bg-surface-container-low flex items-center justify-center text-secondary active:bg-surface-container">
+<span class="material-symbols-outlined text-[20px]">swap_horiz</span>
+</button>
+</div>
+</div>
+</div>
+<!-- 2. NEXT UP SECTION -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between px-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<h2 class="font-label-lg text-label-lg uppercase tracking-wider text-secondary">Next in Waiting Room (3)</h2>
+</div>
+<span class="font-caption text-caption text-secondary font-medium">Auto-paging Active</span>
+</div>
+<!-- Card A: Immediate Next in Line -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-md flex flex-col gap-space-sm">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<div class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-fixed w-11 h-11 rounded-lg font-bold">
+<span class="font-caption text-caption leading-none text-secondary">#</span>
+<span class="font-headline-sm text-headline-sm leading-none">12</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Pooja Nayak</span>
+<span class="bg-surface-container text-on-secondary-container px-1 py-0.5 rounded font-label-sm text-label-sm">32F</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary">+91 97••• ••844</span>
+</div>
+</div>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm px-2.5 py-1 rounded-full">
+            Waiting: 8m
+          </span>
+</div>
+<!-- Clinical Vitals Chip Indicator -->
+<div class="flex items-center gap-1.5 bg-surface-container-low px-space-sm py-1.5 rounded-full self-start">
+<span class="material-symbols-outlined text-primary text-[16px]">monitor_heart</span>
+<span class="font-caption text-caption font-semibold text-on-surface">Vitals Ready: BP 118/78 • Pulse 74 bpm • SpO2 99%</span>
+</div>
+<div class="flex items-center justify-between text-secondary font-label-sm text-label-sm">
+<span>Sched: 10:30 AM</span>
+<span>Checked-in: 10:22 AM</span>
+</div>
+<!-- Action Row -->
+<div class="flex items-center gap-space-xs pt-1">
+<button class="flex-1 h-11 bg-on-surface text-surface rounded-full font-label-lg text-label-lg flex items-center justify-center gap-1.5 active:opacity-90">
+<span class="material-symbols-outlined text-[18px]">door_front</span>
+<span>Call Into Cabin</span>
+</button>
+<button class="h-11 px-3.5 bg-surface-container text-secondary rounded-full font-label-sm text-label-sm flex items-center gap-1 active:bg-surface-container-high">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>+10m</span>
+</button>
+<button class="w-11 h-11 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant active:bg-surface-container-high">
+<span class="material-symbols-outlined text-[18px]">attachment</span>
+</button>
+</div>
+</div>
+<!-- Card B: AI Commuter Verified Patient -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-md flex flex-col gap-space-sm">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<div class="flex flex-col items-center justify-center bg-surface-container text-secondary w-11 h-11 rounded-lg font-bold">
+<span class="font-caption text-caption leading-none text-secondary">#</span>
+<span class="font-headline-sm text-headline-sm leading-none">13</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Mohammed Zaid</span>
+<span class="bg-surface-container text-on-secondary-container px-1 py-0.5 rounded font-label-sm text-label-sm">28M</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary">+91 81••• ••312</span>
+</div>
+</div>
+<span class="bg-surface-container text-tertiary font-label-sm text-label-sm px-2 py-0.5 rounded-full inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">directions_car</span> Arriving in 10m
+          </span>
+</div>
+<!-- AI Voice Auto-Verification Callout -->
+<div class="flex items-center gap-2 bg-secondary-container/50 px-space-sm py-2 rounded-DEFAULT">
+<span class="material-symbols-outlined text-primary text-[18px]">smart_toy</span>
+<div class="flex flex-col">
+<span class="font-caption text-caption text-on-secondary-container font-semibold">AI Assistant Voice Log</span>
+<span class="font-body-sm text-body-sm text-on-surface">Confirmed parking at Basement 2. Walking up.</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-secondary font-label-sm text-label-sm">
+<span>Sched: 10:45 AM</span>
+<span class="text-tertiary font-semibold">Hold until arrival</span>
+</div>
+<!-- Action Row -->
+<div class="flex items-center gap-space-xs pt-1">
+<button class="flex-1 h-11 bg-surface-container-low text-on-surface rounded-full font-label-md text-label-md flex items-center justify-center gap-1.5 active:bg-surface-container">
+<span class="material-symbols-outlined text-[18px] text-primary">chat</span>
+<span>Notify WhatsApp</span>
+</button>
+<button class="h-11 px-3.5 bg-surface-container text-secondary rounded-full font-label-sm text-label-sm flex items-center gap-1 active:bg-surface-container-high">
+<span>+15m Delay</span>
+</button>
+<button class="h-11 px-3.5 bg-primary-container text-on-primary-container rounded-full font-label-sm text-label-sm flex items-center gap-1 active:opacity-90">
+<span>Prep Token</span>
+</button>
+</div>
+</div>
+<!-- Card C: Scheduled with Lab Work attached -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-md flex flex-col gap-space-sm">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<div class="flex flex-col items-center justify-center bg-surface-container text-secondary w-11 h-11 rounded-lg font-bold">
+<span class="font-caption text-caption leading-none text-secondary">#</span>
+<span class="font-headline-sm text-headline-sm leading-none">14</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Rahul Sharma</span>
+<span class="bg-surface-container text-on-secondary-container px-1 py-0.5 rounded font-label-sm text-label-sm">29M</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary">+91 99••• ••650</span>
+</div>
+</div>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm px-2 py-0.5 rounded-full">
+            In Lobby
+          </span>
+</div>
+<div class="flex items-center gap-1.5 bg-surface-container-low px-space-sm py-1.5 rounded-full self-start">
+<span class="material-symbols-outlined text-secondary text-[16px]">biotech</span>
+<span class="font-caption text-caption text-secondary">CBC &amp; Thyroid Panel Attached (Internal Lab)</span>
+</div>
+<div class="flex items-center justify-between text-secondary font-label-sm text-label-sm">
+<span>Sched: 11:00 AM</span>
+<span class="text-primary font-medium">Checked In: 10:28 AM</span>
+</div>
+<div class="flex items-center gap-space-xs pt-1">
+<button class="flex-1 h-11 bg-surface-container-low text-on-surface rounded-full font-label-md text-label-md flex items-center justify-center gap-1 active:bg-surface-container">
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+<span>Assign Dr. Alva</span>
+</button>
+<button class="h-11 px-3.5 bg-surface-container text-secondary rounded-full font-label-sm text-label-sm flex items-center gap-1">
+<span>+10m</span>
+</button>
+</div>
+</div>
+</div>
+<!-- 3. RECENTLY COMPLETED ACCORDION SECTION -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between p-space-sm bg-surface-container-lowest rounded-lg shadow-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span class="font-label-md text-label-md text-on-surface">Recently Completed (9 today)</span>
+</div>
+<span class="material-symbols-outlined text-secondary text-[18px]">expand_more</span>
+</div>
+<!-- Quick summary row -->
+<div class="flex items-center justify-between px-space-md py-2.5 bg-surface-container-low rounded-lg">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm font-bold text-secondary">#10</span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Ananya Rao</span>
+<span class="text-outline-variant">•</span>
+<span class="font-caption text-caption text-secondary">Left at 10:18 AM</span>
+</div>
+<span class="font-caption text-caption text-primary font-semibold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">prescriptions</span> Rx Synced
+        </span>
+</div>
+</div>
+</div>
+<!-- FLOATING ACTION BUTTON (Manual Walk-In Token Generator) -->
+<div class="fixed bottom-20 left-0 right-0 px-margin flex justify-center pointer-events-none z-40">
+<button class="pointer-events-auto flex items-center gap-space-xs bg-primary text-on-primary px-space-xl py-3 rounded-full shadow-lg active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[22px]">add</span>
+<span class="font-label-lg text-label-lg font-bold">Manual Walk-in Token</span>
+</button>
+</div>
+</div></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-4px_16px_rgba(11,28,48,0.06)]" data-active-classes="text-primary font-semibold"><div class="h-16 px-space-sm flex items-center justify-around"><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-0.5 transition-colors text-primary font-semibold" data-path="live-queue" href="#"><span class="material-symbols-outlined text-[24px]">format_list_bulleted</span><span class="font-label-sm text-label-sm">Live Queue</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-0.5 text-on-surface-variant transition-colors" data-path="ai-logs" href="#"><span class="material-symbols-outlined text-[24px]">smart_toy</span><span class="font-label-sm text-label-sm">AI Logs</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-0.5 text-on-surface-variant transition-colors" data-path="doctors" href="#"><span class="material-symbols-outlined text-[24px]">calendar_month</span><span class="font-label-sm text-label-sm">Doctors</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-0.5 text-on-surface-variant transition-colors" data-path="settings" href="#"><span class="material-symbols-outlined text-[24px]">tune</span><span class="font-label-sm text-label-sm">Settings</span></a></div></nav></body></html>

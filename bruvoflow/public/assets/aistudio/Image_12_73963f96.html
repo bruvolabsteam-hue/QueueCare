@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;margin:0;padding:0;background-color:#f8f9ff;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-primary-fixed-variant": "#00513e", "on-secondary": "#ffffff", "primary-container": "#00a884", "on-tertiary-fixed": "#2a1700", "error": "#ba1a1a", "on-tertiary": "#ffffff", "error-container": "#ffdad6", "on-error-container": "#93000a", "outline-variant": "#bccac2", "on-tertiary-container": "#422700", "on-secondary-fixed": "#0e1c2f", "inverse-on-surface": "#eaf1ff", "on-surface": "#0b1c30", "primary": "#006b53", "on-primary-fixed": "#002117", "inverse-surface": "#213145", "secondary-fixed-dim": "#bac7e1", "on-secondary-container": "#58657b", "inverse-primary": "#59dcb5", "surface-container-low": "#eff4ff", "secondary-container": "#d6e3fe", "surface-container": "#e5eeff", "surface-dim": "#cbdbf5", "tertiary-fixed-dim": "#ffb95f", "surface-container-highest": "#d3e4fe", "surface-container-high": "#dce9ff", "surface-container-lowest": "#ffffff", "tertiary": "#855300", "on-primary-container": "#003427", "surface-tint": "#006b53", "outline": "#6c7a74", "on-surface-variant": "#3d4a44", "tertiary-container": "#cf8400", "primary-fixed-dim": "#59dcb5", "background": "#f8f9ff", "on-background": "#0b1c30", "secondary-fixed": "#d6e3fe", "secondary": "#525f75", "surface-variant": "#d3e4fe", "surface-bright": "#f8f9ff", "on-tertiary-fixed-variant": "#653e00", "on-primary": "#ffffff", "on-secondary-fixed-variant": "#3a475c", "tertiary-fixed": "#ffddb8", "primary-fixed": "#79f9d0", "on-error": "#ffffff", "surface": "#f8f9ff" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "space-lg": "1rem", "space-xl": "1.5rem", "space-2xl": "2rem", "gutter-sm": "0.75rem", "margin": "1rem", "space-sm": "0.5rem", "margin-sm": "0.75rem", "margin-lg": "1.5rem", "gutter-lg": "1.5rem", "space-xs": "0.25rem", "space-md": "0.75rem", "gutter": "1rem" }, "fontFamily": { "body-md": ["Inter"], "label-lg": ["Inter"], "headline-lg": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "caption": ["Inter"], "headline-md": ["Plus Jakarta Sans"], "body-sm": ["Inter"], "body-lg": ["Inter"], "label-md": ["Inter"], "label-sm": ["Inter"] }, "fontSize": { "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}], "label-lg": ["14px", {"lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600"}], "headline-lg": ["26px", {"lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "700"}], "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}], "headline-sm": ["18px", {"lineHeight": "24px", "fontWeight": "600"}], "caption": ["10px", {"lineHeight": "12px", "letterSpacing": "0.04em", "fontWeight": "500"}], "headline-md": ["22px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600"}], "body-sm": ["13px", {"lineHeight": "18px", "fontWeight": "400"}], "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}], "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}], "label-sm": ["11px", {"lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600"}] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-gutter flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-xs min-w-0 flex-1"><button aria-label="Go back" class="w-11 h-11 -ml-space-xs flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container-high transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><img alt="ClinicAI Logo" class="h-7 w-auto object-contain flex-shrink-0 hidden sm:block" src="https://lh3.googleusercontent.com/aida/AEtjO1X9IA1Gg7aSge_QAWaSqqIGdmX867rVJVa6SgIBThuIpDNRxwBYFMfWj85MyKrCfb8oZvf0vNbRXRLdQGjKneHjrwnLkESSpucj3-QQzwcJ5qHe6zI6GpDO_Q6MVvj0ucpCWwqztgIfplYe--UO4RvoHeRADstG9B55TEOs-A1BftLQH-2lOmjX1h2Hjr5boVY1F8Sj7Rdve1hFFXpTuV-Nzyf4UJHYKLyxjdYopKvXP_OwVO7b0PrDwDc"/><h1 class="text-headline-sm font-headline-sm text-on-surface truncate ml-space-xs">Record Detail</h1></div><div class="flex items-center flex-shrink-0"><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-[0_1px_3px_rgba(11,25,44,0.08)]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBohn_YMq3Jc4v-WOwGxNocxvoRCstMuQMWbWjEuc2ZXQ6zhujgCnl3gMITi2pqo2hF8KGKkIoAJBwfriuYW1HyhoZD2vFsvHjOgKlA1QSa_1ARO8HDJXOd3M0Xj5EacwMYdC0AaOJTv6ACc2zRjxTAHRVgv15MpHjCqjy5vS9b_Bnazi9wKGTOGq_lB9yS2h-uKXotYSAiA4Yk_BxOR8r8xa8s3peG80wXyHqn8Dwr9Thii6EqIaH9"/></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-safe bg-surface min-h-screen"><div class="flex flex-col w-full px-gutter pb-space-2xl space-y-space-lg">
+<!-- Contextual Document Selector Header Card -->
+<div class="w-full bg-surface-container-lowest rounded-xl shadow-sm p-space-md flex items-center justify-between">
+<button class="flex items-center gap-space-xs bg-surface-container-low px-space-md py-space-xs rounded-full hover:bg-surface-container transition-colors max-w-[78%]" type="button">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0" style="font-variation-settings: 'FILL' 1;">description</span>
+<span class="font-label-md text-text-on-surface truncate">Apollo Diagnostics • Aug 2026</span>
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0">expand_more</span>
+</button>
+<div class="flex items-center gap-space-xs shrink-0">
+<button aria-label="Share Report" class="w-9 h-9 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">ios_share</span>
+</button>
+<button aria-label="Download PDF" class="w-9 h-9 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">download</span>
+</button>
+</div>
+</div>
+<!-- Metric Card: Fasting Blood Sugar Trend with SVG Curve -->
+<section class="w-full bg-surface-container-lowest rounded-xl shadow-sm p-space-lg relative overflow-hidden flex flex-col space-y-space-md">
+<div class="flex items-start justify-between">
+<div class="space-y-space-xs">
+<div class="flex items-center gap-space-xs">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Fasting Blood Sugar (FBS)</h2>
+<span class="px-space-xs py-0.5 rounded-full bg-secondary-container text-on-secondary-fixed font-label-sm text-label-sm">3-Month Trend</span>
+</div>
+<p class="font-caption text-caption text-secondary">Serum Glucose • Fasting 10 hrs</p>
+</div>
+<div class="inline-flex items-center gap-1 px-space-sm py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-md text-label-md shadow-xs">
+<span class="material-symbols-outlined text-[16px]">trending_down</span>
+<span>Improving (-20%)</span>
+</div>
+</div>
+<!-- Quick Stats Metric Progression Badges -->
+<div class="grid grid-cols-3 gap-space-xs py-space-xs">
+<div class="bg-surface-container-low rounded-DEFAULT p-space-xs text-center flex flex-col justify-center">
+<span class="font-caption text-caption text-secondary">Jun 2026</span>
+<span class="font-headline-sm text-headline-sm text-error">128</span>
+<span class="font-label-sm text-label-sm text-error">Elevated</span>
+</div>
+<div class="bg-surface-container-low rounded-DEFAULT p-space-xs text-center flex flex-col justify-center">
+<span class="font-caption text-caption text-secondary">Jul 2026</span>
+<span class="font-headline-sm text-headline-sm text-tertiary">118</span>
+<span class="font-label-sm text-label-sm text-tertiary">Borderline</span>
+</div>
+<div class="bg-primary/10 rounded-DEFAULT p-space-xs text-center flex flex-col justify-center relative">
+<span class="font-caption text-caption text-primary">Aug 2026</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">102</span>
+<span class="font-label-sm text-label-sm text-primary">Near Optimal</span>
+</div>
+</div>
+<!-- Minimalist Sparkline SVG Chart -->
+<div class="w-full h-32 relative">
+<svg class="w-full h-full overflow-visible" preserveaspectratio="none" viewbox="0 0 340 110">
+<defs>
+<lineargradient id="curveGradient" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#00A884" stop-opacity="0.32"></stop>
+<stop offset="100%" stop-color="#00A884" stop-opacity="0.0"></stop>
+</lineargradient>
+<filter height="140%" id="emeraldGlow" width="140%" x="-20%" y="-20%">
+<fedropshadow dx="0" dy="3" flood-color="#00A884" flood-opacity="0.4" stddeviation="4"></fedropshadow>
+</filter>
+</defs>
+<!-- Dashed Threshold Reference Band for Normal Upper Limit (99 mg/dL) -->
+<line stroke="#bccac2" stroke-dasharray="4,4" stroke-width="1.2" x1="0" x2="340" y1="88" y2="88"></line>
+<text class="fill-secondary font-caption text-[10px]" text-anchor="end" x="336" y="82">Normal target max (99)</text>
+<!-- Soft Area Under Curve -->
+<path d="M 30,22 Q 170,44 310,80 L 310,110 L 30,110 Z" fill="url(#curveGradient)"></path>
+<!-- Smooth Curved Trend Line -->
+<path d="M 30,22 Q 170,44 310,80" fill="none" filter="url(#emeraldGlow)" stroke="#00A884" stroke-linecap="round" stroke-width="3.5"></path>
+<!-- Point 1 (Jun) -->
+<circle class="fill-surface-container-lowest" cx="30" cy="22" r="5" stroke="#ba1a1a" stroke-width="3"></circle>
+<!-- Point 2 (Jul) -->
+<circle class="fill-surface-container-lowest" cx="170" cy="46" r="5" stroke="#cf8400" stroke-width="3"></circle>
+<!-- Point 3 (Aug - Current Active Point with Glow Ring) -->
+<circle class="fill-primary/20 animate-ping" cx="310" cy="80" r="10"></circle>
+<circle class="fill-primary" cx="310" cy="80" r="6" stroke="#ffffff" stroke-width="2.5"></circle>
+</svg>
+</div>
+<!-- Reference Range Footnote -->
+<div class="flex items-center justify-between pt-space-xs text-on-surface-variant font-caption text-caption">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-primary-container inline-block"></span>
+<span>Normal reference: <strong>70 - 99 mg/dL</strong></span>
+</div>
+<span class="text-primary font-label-sm text-label-sm">Safe Direction</span>
+</div>
+</section>
+<!-- Conversational AI Clarification Stream -->
+<section class="w-full flex flex-col space-y-space-md">
+<!-- Verification Timestamp Chip -->
+<div class="flex items-center justify-center my-space-xs">
+<div class="flex items-center gap-1.5 px-space-md py-1 rounded-full bg-surface-container text-on-secondary-container font-caption text-caption shadow-xs">
+<span class="material-symbols-outlined text-[14px] text-primary" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span>Today, 10:42 AM • Analysis verified against Apollo Lab standard range</span>
+</div>
+</div>
+<!-- User Query Bubble (Right-aligned, Deep Navy) -->
+<div class="flex justify-end">
+<div class="max-w-[85%] bg-on-secondary-fixed text-on-secondary rounded-2xl rounded-tr-xs px-space-lg py-space-md shadow-md">
+<p class="font-body-md text-body-md">Tell my sugar level from past two months in simple words.</p>
+<span class="block text-right text-surface-variant/60 font-caption text-[10px] mt-1">10:41 AM</span>
+</div>
+</div>
+<!-- AI Clinical Explainer Response (Left-aligned) -->
+<div class="flex items-start gap-space-xs w-full">
+<!-- Assistant Avatar with Emerald Accent -->
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-on-primary shrink-0 shadow-md">
+<span class="material-symbols-outlined text-[22px]">vital_signs</span>
+</div>
+<!-- AI Response Container -->
+<div class="flex-1 bg-surface-container-lowest rounded-2xl rounded-tl-xs p-space-lg shadow-sm space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="font-label-lg text-label-lg text-on-surface">ClinicAI Assistant</span>
+<span class="px-space-xs py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-caption text-[10px] uppercase">Clinical AI</span>
+</div>
+<button aria-label="Listen to explanation" class="text-secondary hover:text-on-surface" onclick="toggleSpeech(this)" type="button">
+<span class="material-symbols-outlined text-[20px]">volume_up</span>
+</button>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+          Great news, Rahul! Your fasting blood sugar has shown <span class="font-label-md text-primary">consistent, healthy improvement</span> over the last two months.
+        </p>
+<!-- Metric Breakdown Pill List -->
+<div class="space-y-space-xs">
+<!-- August Record -->
+<div class="flex items-start gap-space-sm bg-surface-container-low rounded-DEFAULT p-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div class="font-body-sm text-body-sm text-on-surface">
+<strong class="font-label-sm text-primary">August 2026 (102 mg/dL):</strong> Safely within the near-normal target zone. That is a noticeable 14% drop from last month.
+            </div>
+</div>
+<!-- July Record -->
+<div class="flex items-start gap-space-sm bg-surface-container-low rounded-DEFAULT p-space-sm">
+<span class="material-symbols-outlined text-tertiary text-[20px] shrink-0 mt-0.5" style="font-variation-settings: 'FILL' 1;">change_circle</span>
+<div class="font-body-sm text-body-sm text-on-surface">
+<strong class="font-label-sm text-tertiary">July 2026 (118 mg/dL):</strong> Was slightly elevated above optimal thresholds, trending borderline.
+            </div>
+</div>
+<!-- Lifestyle Correlation Note -->
+<div class="flex items-start gap-space-sm bg-secondary-container/50 rounded-DEFAULT p-space-sm">
+<span class="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5" style="font-variation-settings: 'FILL' 1;">directions_walk</span>
+<div class="font-body-sm text-body-sm text-on-surface">
+<strong class="font-label-sm text-on-surface">Key Driver:</strong> Consistent morning 30-min walking habits and decreased intake of refined carbohydrates logged in your profile.
+            </div>
+</div>
+</div>
+<!-- Clinical Disclaimer Callout -->
+<div class="flex items-center gap-space-xs bg-tertiary-fixed/30 rounded-DEFAULT p-space-sm text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[18px] text-tertiary shrink-0">info</span>
+<p class="font-caption text-caption">Informational summary only. Consult Dr. Sharma for formal diagnosis or medication updates.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Docked Bottom Interaction & Voice/Text Prompt Bar -->
+<section class="sticky bottom-2 w-full pt-space-xs">
+<div class="bg-surface-container-lowest/95 backdrop-blur-md rounded-2xl shadow-xl p-space-sm space-y-space-sm">
+<!-- Quick Follow-up Suggestion Chips -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-1 no-scrollbar">
+<button class="shrink-0 px-space-md py-1.5 rounded-full bg-surface-container hover:bg-surface-container-high font-label-sm text-label-sm text-on-surface transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px] text-primary">nutrition</span>
+          What food should I avoid?
+        </button>
+<button class="shrink-0 px-space-md py-1.5 rounded-full bg-surface-container hover:bg-surface-container-high font-label-sm text-label-sm text-on-surface transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px] text-secondary">lab_research</span>
+          Explain HbA1c
+        </button>
+<button class="shrink-0 px-space-md py-1.5 rounded-full bg-surface-container hover:bg-surface-container-high font-label-sm text-label-sm text-on-surface transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px] text-secondary">send</span>
+          Share with Doctor
+        </button>
+</div>
+<!-- Input Bar With Pill Shape & Tactile Actions -->
+<div class="flex items-center gap-space-xs bg-surface-container-low rounded-full px-space-sm py-1.5">
+<!-- Attachment / Add Lab Report Button -->
+<button aria-label="Upload PDF Lab Report" class="w-10 h-10 rounded-full flex items-center justify-center text-secondary hover:text-on-surface hover:bg-surface-container transition-colors shrink-0" type="button">
+<span class="material-symbols-outlined text-[22px]">attach_file</span>
+</button>
+<!-- Prompt Text Input -->
+<input class="flex-1 bg-transparent border-0 outline-none text-on-surface placeholder:text-secondary font-body-md text-body-md px-space-xs" placeholder="Ask anything about your reports..." type="text"/>
+<!-- Voice Query Microphone Button -->
+<button aria-label="Voice Query" class="w-10 h-10 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center hover:opacity-90 transition-opacity shrink-0 relative" onclick="toggleVoicePulse(this)" type="button">
+<span class="material-symbols-outlined text-[20px]">mic</span>
+</button>
+<!-- Deep Navy Submit Button -->
+<button aria-label="Send Query" class="w-10 h-10 rounded-full bg-on-secondary-fixed text-on-secondary flex items-center justify-center hover:opacity-90 active:scale-95 transition-all shrink-0" type="button">
+<span class="material-symbols-outlined text-[20px]">arrow_upward</span>
+</button>
+</div>
+</div>
+</section>
+</div>
+<script>
+  function toggleSpeech(btn) {
+    const icon = btn.querySelector('.material-symbols-outlined');
+    if (!icon) return;
+    if (icon.innerText === 'volume_up') {
+      icon.innerText = 'graphic_eq';
+      setTimeout(() => {
+        icon.innerText = 'volume_up';
+      }, 4000);
+    } else {
+      icon.innerText = 'volume_up';
+    }
+  }
+
+  function toggleVoicePulse(micBtn) {
+    micBtn.classList.toggle('ring-4');
+    micBtn.classList.toggle('ring-primary-container/40');
+  }
+</script></main></body></html>

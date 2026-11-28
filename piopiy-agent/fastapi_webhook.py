@@ -606,43 +606,73 @@ async def transfer_to_doctor(request: Request):
 # SMS & WHATSAPP PLACEHOLDERS
 # ──────────────────────────────────────────────
 async def send_whatsapp(phone: str, message: str):
-    """Send a WhatsApp message using Meta Cloud API."""
+    """Send a WhatsApp message using WATI API v3 (session message)."""
     try:
-        token = os.environ.get("WHATSAPP_TOKEN")
-        phone_id = os.environ.get("WHATSAPP_PHONE_ID")
+        wati_url = os.environ.get("WATI_API_URL")
+        wati_key = os.environ.get("WATI_API_KEY")
 
-        if not token or not phone_id:
-            logger.warning("⚠️ WhatsApp credentials missing. Skipping message.")
+        if not wati_url or not wati_key:
+            logger.warning("⚠️ WATI credentials missing. Skipping WhatsApp message.")
             return
 
-        url = f"https://graph.facebook.com/v19.0/{phone_id}/messages"
+        # Clean phone to digits only (no + prefix) — WATI expects 919XXXXXXXXX format
+        clean_phone = phone.replace("+", "").strip()
+
+        # Try sending a session message first (free, within 24-hour window)
+        url = f"{wati_url}/messages/send-session-message/{clean_phone}"
 
         headers = {
-            "Authorization": f"Bearer {token}",
+            "Authorization": f"Bearer {wati_key}",
             "Content-Type": "application/json"
         }
 
-        clean_phone = phone.replace("+", "")
-
         payload = {
-            "messaging_product": "whatsapp",
-            "to": clean_phone,
-            "type": "text",
-            "text": {
-                "body": message
-            }
+            "text": message
         }
 
         async with aiohttp.ClientSession() as session:
             async with session.post(url, headers=headers, json=payload) as resp:
                 result = await resp.json()
-                if resp.status == 200:
-                    logger.info(f"✅ WhatsApp sent to {phone}")
+                if resp.status in [200, 201]:
+                    logger.info(f"✅ WATI WhatsApp sent to {clean_phone}")
                 else:
-                    logger.error(f"❌ WhatsApp failed: {result}")
+                    logger.warning(f"⚠️ WATI session message failed (status {resp.status}): {result}")
+                    # Fallback: try template message if session message fails
+                    await send_whatsapp_template(clean_phone, message, wati_url, wati_key)
 
     except Exception as e:
-        logger.error(f"❌ Error sending WhatsApp: {e}")
+        logger.error(f"❌ Error sending WATI WhatsApp: {e}")
+
+
+async def send_whatsapp_template(phone: str, message: str, wati_url: str, wati_key: str):
+    """Fallback: Send WhatsApp via WATI template message when session window is closed."""
+    try:
+        url = f"{wati_url}/messages/send-template-message/{phone}"
+
+        headers = {
+            "Authorization": f"Bearer {wati_key}",
+            "Content-Type": "application/json"
+        }
+
+        # Use a simple utility template — you can customize this in WATI dashboard
+        payload = {
+            "template_name": "appointment_confirmation",
+            "broadcast_name": "queuecare_booking",
+            "parameters": [
+                {"name": "1", "value": message}
+            ]
+        }
+
+        async with aiohttp.ClientSession() as session:
+            async with session.post(url, headers=headers, json=payload) as resp:
+                result = await resp.json()
+                if resp.status in [200, 201]:
+                    logger.info(f"✅ WATI template WhatsApp sent to {phone}")
+                else:
+                    logger.error(f"❌ WATI template message also failed: {result}")
+
+    except Exception as e:
+        logger.error(f"❌ Error sending WATI template WhatsApp: {e}")
 
 
 async def send_sms(phone: str, message: str):

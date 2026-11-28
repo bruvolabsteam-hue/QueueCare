@@ -1,0 +1,15 @@
+{
+  "name": "bruvoflow",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "services/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace=apps/mobile\" \"npm run dev --workspace=services/agent\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
